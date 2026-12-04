@@ -1,12 +1,12 @@
 <section data-slide="what-weve-heard"
-         data-layout="catalog"
+         data-layout="custom" data-autoslide="13000"
          
-         aria-label="Slide 3: What we&#x27;ve heard from researchers"
-         class="slide" data-catalog="cb-what-weve-heard@1.0.0">
+         aria-label="Slide 2: Sound familiar? What researchers tell us"
+         class="slide">
 
   <div class="layout">
-    <p class="eyebrow">The friction</p>
-    <h1>What we've heard from researchers</h1>
+    <p class="eyebrow">What researchers tell us</p>
+    <h1>Sound familiar?</h1>
 
     <ul class="quotes">
       <li>
@@ -26,6 +26,8 @@
         <blockquote><p>I got a $12K bill last month. It's opaque, and I don't have time to wade through it.</p></blockquote>
       </li>
     </ul>
+
+    <p class="answer">CloudBank was built to fix all four.</p>
 
     <p class="source">Paraphrased from conversations with researchers</p>
   </div>
@@ -91,7 +93,7 @@
 
     section[data-slide="what-weve-heard"] h1 {
       font-family: var(--font-display);
-      font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+      font-size: clamp(2.75rem, 4.4vw, 5.25rem);
       font-weight: var(--slide-heading-weight);
       line-height: 1.1;
       letter-spacing: -0.01em;
@@ -143,6 +145,28 @@
     }
 
     section[data-slide="what-weve-heard"] blockquote p { margin: 0; }
+
+    section[data-slide="what-weve-heard"] .answer {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 2.6vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--cb-accent-teal);
+      margin: var(--space-6) 0 0;
+    }
+
+    /* Quotes pop in one after another, then the answer */
+    @media (prefers-reduced-motion: no-preference) {
+      section[data-slide="what-weve-heard"].present li {
+        animation: booth-pop 0.6s ease-out both;
+      }
+      section[data-slide="what-weve-heard"].present li:nth-child(2) { animation-delay: 0.9s; }
+      section[data-slide="what-weve-heard"].present li:nth-child(3) { animation-delay: 1.8s; }
+      section[data-slide="what-weve-heard"].present li:nth-child(4) { animation-delay: 2.7s; }
+      section[data-slide="what-weve-heard"].present .answer {
+        animation: booth-rise 0.8s ease-out 4s both;
+      }
+    }
 
     section[data-slide="what-weve-heard"] .source {
       position: absolute;

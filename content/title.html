@@ -1,8 +1,8 @@
 <section data-slide="title"
-         data-layout="catalog"
+         data-layout="custom" data-autoslide="9000"
          
-         aria-label="Slide 1: Accelerating Discovery in the Commercial Cloud for Science &amp; Engineering"
-         class="slide" data-catalog="cb-title@1.2.0">
+         aria-label="Slide 1: CloudBank at AGU, Booth 832"
+         class="slide">
 
   <div class="layout">
     <div class="brand">
@@ -15,13 +15,19 @@
 
     <div class="titles">
       <h1>Accelerating Discovery in the Commercial Cloud for Science &amp; Engineering</h1>
-      <p class="subtitle">AGU FALL MEETING</p>
+      <p class="subtitle">Cloud computing for your research, at no cost to you</p>
     </div>
 
-    <div class="presenter">
-      
-      <p class="affiliation">University of Washington eScience Institute</p>
-      <p class="date">Dec 7 - 11, 2026</p>
+    <div class="cta">
+      <p class="booth"><span class="booth-label">Visit us at</span> Booth #832</p>
+      <div class="presenter">
+        <p class="date">AGU Fall Meeting · Dec 7–11, 2026</p>
+        <p class="affiliation">University of Washington eScience Institute</p>
+      </div>
+      <figure class="qr">
+        <img src="../assets/images/booth/cloudbank-qr.png" alt="QR code linking to cloudbank.org">
+        <figcaption>Scan to get started</figcaption>
+      </figure>
     </div>
   </div>
 
@@ -138,12 +144,74 @@
       font-weight: 400;
       line-height: 1.3;
       text-wrap: balance;
-      color: var(--fg-muted);
+      color: var(--slide-accent);
+      font-weight: 600;
       margin: 0;
     }
 
     section[data-slide="title"] .subtitle:empty {
       display: none;
+    }
+
+    /* Booth call to action: badge, event details, QR code */
+    section[data-slide="title"] .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(2rem, 3.5vw, 4.5rem);
+      text-align: left;
+    }
+
+    section[data-slide="title"] .booth {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 2.9vw, 3.5rem);
+      font-weight: 900;
+      line-height: 1.05;
+      color: var(--cb-deep-navy);
+      background: var(--cb-accent-amber);
+      border-radius: var(--radius-lg);
+      padding: var(--space-2) var(--space-4);
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    section[data-slide="title"] .booth-label {
+      display: block;
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.3vw, 1.625rem);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    section[data-slide="title"] .qr {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-1);
+    }
+
+    section[data-slide="title"] .qr img {
+      width: clamp(8rem, 8.5vw, 10rem);
+      height: auto;
+      image-rendering: pixelated;
+    }
+
+    section[data-slide="title"] .qr figcaption {
+      font-size: clamp(1.5rem, 1.3vw, 1.625rem);
+      font-weight: 600;
+      color: var(--head);
+      white-space: nowrap;
+    }
+
+    /* Entrance: title rises in, then the booth badge */
+    @media (prefers-reduced-motion: no-preference) {
+      section[data-slide="title"].present .titles {
+        animation: booth-rise 0.9s ease-out both;
+      }
+      section[data-slide="title"].present .cta {
+        animation: booth-rise 0.9s ease-out 0.5s both;
+      }
     }
 
     /* Presenter details */

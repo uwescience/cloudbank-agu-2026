@@ -4,6 +4,19 @@
 <script src="../assets/reveal/reveal.min.js"></script>
 <script src="../assets/reveal/plugin/notes/notes.js"></script>
 <script>
+  // Booth kiosk build: the deck advances and loops on its own.
+  //   A        pause / resume auto-advance (the round control, top right, too)
+  //   → / ←    step by hand; auto-advance pauses, then resumes after
+  //            BOOTH_RESUME_MS without a key press, click or touch
+  //   F        fullscreen     S  presenter view     Esc  overview
+  // Each slide can set its own time with data-autoslide="<ms>" on its <section>.
+  var BOOTH_SLIDE_MS  = 10000;   // default time on each slide
+  var BOOTH_RESUME_MS = 45000;   // idle time before a paused loop restarts
+  var BOOTH_CURSOR_MS = 3000;    // idle time before the mouse pointer hides
+
+  var reduceMotion = window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   Reveal.initialize({
     hash: true,          // #/N in URL so deep-links and browser back/forward work
     width: '100%',       // Fill viewport (no fixed-canvas scaling); preserves vw-based font sizes
@@ -11,8 +24,13 @@
     margin: 0,
     minScale: 1,
     maxScale: 1,
-    transition: 'none',  // Instant; change to 'fade' or 'slide' if preferred
-    slideNumber: 'c/t',  // "current / total" in the bottom-right corner
+    transition: reduceMotion ? 'none' : 'fade',
+    transitionSpeed: 'slow',
+    backgroundTransition: reduceMotion ? 'none' : 'fade',
+    autoSlide: BOOTH_SLIDE_MS,
+    autoSlideStoppable: true,  // pausable (WCAG 2.2.2); shows the play/pause control
+    loop: true,
+    slideNumber: false,  // passers-by don't need "6 / 8"
     controls: false,     // Keyboard and touch are sufficient
     progress: false,
     center: false,       // Slides fill the canvas; no vertical centering
@@ -21,6 +39,62 @@
     help: true,          // ? key shows keyboard shortcut help
     plugins: [ RevealNotes ],
   });
+
+  // Restart a paused loop after a quiet spell, so the deck never sits on one
+  // slide after a visitor (or staff member) taps through it.
+  (function () {
+    var resumeTimer = null, cursorTimer = null;
+    function scheduleResume() {
+      clearTimeout(resumeTimer);
+      resumeTimer = setTimeout(function () {
+        if (Reveal.isAutoSliding && !Reveal.isAutoSliding()) Reveal.toggleAutoSlide(true);
+      }, BOOTH_RESUME_MS);
+    }
+    function activity() {
+      document.body.classList.remove('booth-idle');
+      clearTimeout(cursorTimer);
+      cursorTimer = setTimeout(function () {
+        document.body.classList.add('booth-idle');
+      }, BOOTH_CURSOR_MS);
+      scheduleResume();
+    }
+    ['keydown', 'mousedown', 'mousemove', 'touchstart', 'wheel'].forEach(function (t) {
+      document.addEventListener(t, activity, { passive: true });
+    });
+    Reveal.on('autoslidepaused', scheduleResume);
+    activity();
+  })();
+
+  // Count-up numbers: <span data-countup="2.24" data-decimals="2"
+  // data-prefix="$" data-suffix="M">$2.24M</span>. The final value is in the
+  // HTML, so screen readers, print and reduced-motion users see it as written.
+  (function () {
+    var DURATION = 1400;
+    function fmt(v, el) {
+      var d = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      var s = v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+      return (el.getAttribute('data-prefix') || '') + s + (el.getAttribute('data-suffix') || '');
+    }
+    function run(slide) {
+      if (reduceMotion || !slide) return;
+      slide.querySelectorAll('[data-countup]').forEach(function (el) {
+        var target = parseFloat(el.getAttribute('data-countup'));
+        if (isNaN(target)) return;
+        var final = el.textContent, start = null;
+        el.textContent = fmt(0, el);
+        function step(ts) {
+          if (start === null) start = ts;
+          var t = Math.min(1, (ts - start) / DURATION);
+          var eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = t < 1 ? fmt(target * eased, el) : final;
+          if (t < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }
+    Reveal.on('ready', function (e) { run(e.currentSlide); });
+    Reveal.on('slidechanged', function (e) { run(e.currentSlide); });
+  })();
 </script>
 </body>
 </html>
