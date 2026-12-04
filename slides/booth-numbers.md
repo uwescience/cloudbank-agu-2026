@@ -7,10 +7,10 @@ objective: obj-2
 locked: true
 ---
 # Key message
-292 research projects and $2.24M in a year, plus 78 courses, ~40 schools and ~2,000 students
+383 research projects and $3.07M allocated, plus 99 Classroom courses, ~40 schools and 4,091 students
 
 ## Source
-CloudBank allocation records, October 2025 to October 2026 · CloudBank Classroom allocations, 2026
+CloudBank allocation and Classroom records, figures supplied December 2026 (date range to confirm). School count (~40) is from the earlier October 2025 to October 2026 figures.
 
 ## Notes
 Hand-edited for the AGU booth loop (locked). Edit content/booth-numbers.html directly. Merges catalog cb-by-the-numbers and cb-classroom-reach.

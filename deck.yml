@@ -5,7 +5,7 @@
 #
 # AGU booth loop: the deck advances and loops on its own (see
 # shared/footer.html). Each slide sets its time with data-autoslide; the
-# whole loop runs about 110 seconds.
+# whole loop runs about 130 seconds.
 title: "CloudBank at AGU 2026, Booth 832"
 audience: "Earth and space scientists, educators and students walking past the AGU exhibit hall booth"
 # Total talk length in minutes (integer).
@@ -25,6 +25,7 @@ slides:
   - what-weve-heard
   - earth-data
   - seismology-story
+  - earth-community
   - what-is
   - booth-numbers
   - classroom-booth

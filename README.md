@@ -8,7 +8,7 @@ This is a draft presentation to demonstrate the built-in catalog slides common t
 
 ## At the booth (AGU 2026, Booth #832)
 
-This branch is the booth cut: 10 slides that advance and loop on their own (about 110 seconds a loop) and run with no internet.
+This branch is the booth cut: 11 slides that advance and loop on their own (about 2 minutes a loop) and run with no internet.
 
 1. Build the one-file deck: `./build.sh && ./publish.sh`, then copy `build/index-published.html` to the booth laptop. Fonts, images and reveal.js are all inside it.
 2. Open it in Chrome and press `F` for fullscreen. It works on 1080p and 4K screens at normal browser zoom.
