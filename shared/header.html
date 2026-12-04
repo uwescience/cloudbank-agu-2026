@@ -259,6 +259,12 @@
       100% { opacity: 1; transform: none; }
     }
 
+    /* Slow push-in on a photo, over the time the slide is up */
+    @keyframes booth-zoom {
+      from { transform: scale(1); }
+      to   { transform: scale(1.07); }
+    }
+
     @keyframes booth-light {
       from { background-color: var(--slide-bg-subtle); }
       to   { background-color: var(--cb-paper-warm); }
