@@ -1,12 +1,12 @@
 <section data-slide="rule-of-thumb-costs"
-         data-layout="catalog"
+         data-layout="custom" data-autoslide="11000"
          
-         aria-label="Slide 13: Rule-of-thumb cloud costs"
-         class="slide" data-catalog="cb-rule-of-thumb-costs@2.0.0">
+         aria-label="Slide 8: What does the cloud actually cost?"
+         class="slide">
 
   <div class="layout">
-    <h1>Rule-of-thumb cloud costs</h1>
-    <p class="lede">A few numbers to anchor your estimate</p>
+    <h1>What does the cloud actually cost?</h1>
+    <p class="lede">Three rule-of-thumb numbers to anchor your estimate</p>
 
     <dl class="tiles">
       <div class="tile">
@@ -77,6 +77,8 @@
 
     section[data-slide="rule-of-thumb-costs"] .layout {
       flex: 1;
+      height: 100%;
+      box-sizing: border-box;
       min-width: 0;
       min-height: 0;
       display: flex;
@@ -143,16 +145,33 @@
     }
 
     section[data-slide="rule-of-thumb-costs"] .callout {
-      background: var(--slide-bg-subtle);
-      border-left: var(--slide-accent-size) solid var(--slide-accent);
-      padding: var(--space-2) var(--space-3);
+      background: var(--cb-deep-navy);
+      color: var(--slide-text-on-dark);
+      border-left: 0.5rem solid var(--cb-accent-amber);
+      border-radius: var(--radius-md);
+      padding: var(--space-3) var(--space-4);
       margin: var(--space-4) 0 0;
-      font-size: clamp(1.5rem, 1.7vw, 2rem);
+      font-size: clamp(1.5rem, 2vw, 2.375rem);
       line-height: 1.3;
     }
 
     section[data-slide="rule-of-thumb-costs"] .callout strong {
-      color: var(--head);
+      color: var(--cb-accent-amber);
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(1.875rem, 2.5vw, 3rem);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      section[data-slide="rule-of-thumb-costs"].present .tile {
+        animation: booth-pop 0.6s ease-out both;
+      }
+      section[data-slide="rule-of-thumb-costs"].present .tile:nth-child(1) { animation-delay: 0.3s; }
+      section[data-slide="rule-of-thumb-costs"].present .tile:nth-child(2) { animation-delay: 0.9s; }
+      section[data-slide="rule-of-thumb-costs"].present .tile:nth-child(3) { animation-delay: 1.5s; }
+      section[data-slide="rule-of-thumb-costs"].present .callout {
+        animation: booth-rise 0.7s ease-out 2.6s both;
+      }
     }
 
     section[data-slide="rule-of-thumb-costs"] .source {

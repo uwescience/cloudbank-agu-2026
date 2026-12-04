@@ -1,0 +1,228 @@
+<section data-slide="seismology-story"
+         data-layout="custom" data-autoslide="13000"
+         aria-label="Slide 4: Story: 1.3 PB of seismic data, processed in under three days"
+         class="slide">
+
+  <div class="layout">
+    <div class="story">
+      <p class="eyebrow">Earth science in the cloud · UW Earth &amp; Space Sciences</p>
+      <h1>1.3 PB of seismic data, processed in <span class="hl">under three days</span></h1>
+
+      <dl class="stats">
+        <div class="stat">
+          <dt><span data-countup="4.3" data-decimals="1" data-suffix=" billion">4.3 billion</span></dt>
+          <dd>P- and S-wave picks</dd>
+        </div>
+        <div class="stat">
+          <dt><span class="approx">~</span><span data-countup="145000">145,000</span></dt>
+          <dd>containerized jobs on AWS</dd>
+        </div>
+        <div class="stat">
+          <dt><span data-countup="47354">47,354</span></dt>
+          <dd>stations, 2002 to 2025</dd>
+        </div>
+      </dl>
+
+      <p class="how">Deep learning (PhaseNet) on open seismic data, by Yiyu Ni, Marine Denolle and colleagues with eScience software engineers, EarthScope and AWS.</p>
+
+      <p class="payoff">The cloud has a steep learning curve. CloudBank helps you climb it.</p>
+      <p class="support">Supported by NSF, Schmidt Sciences and CloudBank</p>
+    </div>
+
+    <figure class="map">
+      <img src="../assets/images/booth/seismology-map.png" alt="Map of Southern California and northern Baja California with earthquakes marked as yellow, blue and red circles along the faults, and an orange outline around the study region">
+    </figure>
+
+    <p class="source">Sources: Ni, Denolle et al., "A global-scale database of seismic phases from cloud-based picking at petabyte scale," Seismica (2025), doi:10.26443/seismica.v4i2.1738 · Krauss et al., "Seismology in the cloud: guidance for the individual researcher," Seismica · Map: Marine Denolle</p>
+  </div>
+
+  <aside class="notes">
+    A SEISMOLOGY STORY FROM UW. Yiyu Ni, Marine Denolle (UW Earth and Space
+    Sciences) and colleagues built the first global-scale database of seismic
+    phase picks: 4.3 billion P- and S-wave picks from 1.3 PB of continuous
+    data, recorded by 47,354 stations from 2002 to 2025. They ran about
+    145,000 containerized jobs on AWS and finished in under three days, using
+    the PhaseNet deep learning model through SeisBench. The work grew from a
+    2022 eScience Incubator project (Zoe Krauss, with eScience's Scott
+    Henderson) that ran an earthquake detection workflow on Azure; its paper
+    found the cloud has a steep learning curve but is cost-effective. That
+    learning curve is what CloudBank shortens. Support: NSF (including the
+    SCOPED project), Schmidt Sciences and CloudBank, with the eScience
+    Scientific Software Engineering Center, EarthScope Consortium and AWS
+    cloud architects. Marine Denolle's LinkedIn post says "a day of
+    computing"; the paper says under three days, so the slide uses the paper.
+  </aside>
+
+  <style>
+    section[data-slide="seismology-story"] {
+      --bg: var(--slide-bg-dark);
+      --fg: var(--slide-text-on-dark);
+      --fg-muted: var(--slide-text-muted-on-dark);
+      --hl: var(--cb-accent-teal);
+      --num: var(--cb-accent-amber);
+      background: var(--bg);
+      color: var(--fg);
+      position: relative;
+      text-align: left;
+    }
+
+    section[data-slide="seismology-story"]::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: var(--slide-accent-size);
+      background: var(--slide-accent);
+    }
+
+    section[data-slide="seismology-story"] .layout {
+      flex: 1;
+      height: 100%;
+      box-sizing: border-box;
+      min-width: 0;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: clamp(2rem, 4vw, 5rem);
+      padding: clamp(2.5rem, 4.5vw, 4.5rem) clamp(2rem, 6vw, 7.5rem) clamp(4.5rem, 7vw, 7rem);
+    }
+
+    section[data-slide="seismology-story"] .story {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    section[data-slide="seismology-story"] .story p,
+    section[data-slide="seismology-story"] .stats,
+    section[data-slide="seismology-story"] dd {
+      margin: 0;
+    }
+
+    section[data-slide="seismology-story"] .eyebrow {
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.5vw, 1.75rem);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--fg-muted);
+    }
+
+    section[data-slide="seismology-story"] h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 3.6vw, 4.25rem);
+      font-weight: var(--slide-heading-weight);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+      color: var(--fg);
+      margin: 0;
+    }
+
+    section[data-slide="seismology-story"] .hl {
+      color: var(--hl);
+    }
+
+    section[data-slide="seismology-story"] .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1rem, 2vw, 2.5rem);
+      padding: var(--space-2) 0;
+    }
+
+    section[data-slide="seismology-story"] .stat {
+      min-width: 0;
+      border-top: var(--slide-accent-size) solid var(--num);
+      padding-top: var(--space-2);
+    }
+
+    section[data-slide="seismology-story"] dt {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 3.4vw, 4rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--num);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    section[data-slide="seismology-story"] .approx {
+      font-weight: 700;
+    }
+
+    section[data-slide="seismology-story"] dd {
+      margin-top: var(--space-1);
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.6vw, 1.875rem);
+      line-height: 1.3;
+      color: var(--fg);
+    }
+
+    section[data-slide="seismology-story"] .how {
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.6vw, 1.875rem);
+      line-height: 1.35;
+      color: var(--fg-muted);
+    }
+
+    section[data-slide="seismology-story"] .payoff {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.2vw, 2.625rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--hl);
+      padding-left: var(--space-3);
+      border-left: var(--slide-accent-size) solid var(--hl);
+    }
+
+    section[data-slide="seismology-story"] .support {
+      font-family: var(--font-body);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--fg);
+    }
+
+    section[data-slide="seismology-story"] .map {
+      margin: 0;
+      background: var(--cb-white);
+      border-radius: var(--radius-lg);
+      padding: var(--space-1);
+      box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.35);
+    }
+
+    /* The source image is 523 px wide: show it near native size so it stays sharp */
+    section[data-slide="seismology-story"] .map img {
+      display: block;
+      width: clamp(20rem, 27vw, 33rem);
+      height: auto;
+      border-radius: var(--radius-md);
+    }
+
+    section[data-slide="seismology-story"] .source {
+      position: absolute;
+      left: clamp(2rem, 6vw, 7.5rem);
+      right: clamp(2rem, 6vw, 7.5rem);
+      bottom: clamp(1rem, 2vw, 2rem);
+      font-size: clamp(1rem, 1.1vw, 1.25rem);
+      line-height: 1.3;
+      color: var(--fg-muted);
+      margin: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      section[data-slide="seismology-story"].present .map {
+        animation: booth-pop 0.8s ease-out 0.3s both;
+      }
+      section[data-slide="seismology-story"].present .stat {
+        animation: booth-rise 0.6s ease-out both;
+      }
+      section[data-slide="seismology-story"].present .stat:nth-child(2) { animation-delay: 0.4s; }
+      section[data-slide="seismology-story"].present .stat:nth-child(3) { animation-delay: 0.8s; }
+      section[data-slide="seismology-story"].present .payoff {
+        animation: booth-rise 0.7s ease-out 3s both;
+      }
+    }
+  </style>
+</section>

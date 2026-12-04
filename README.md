@@ -6,6 +6,16 @@ This is a draft presentation to demonstrate the built-in catalog slides common t
 
 **Live deck:** once GitHub Pages is on (see [Share](#share)), the deck is at `https://aaarendt.github.io/cloudbank-intro/`. Replace this line with the link.
 
+## At the booth (AGU 2026, Booth #832)
+
+This branch is the booth cut: 10 slides that advance and loop on their own (about 110 seconds a loop) and run with no internet.
+
+1. Build the one-file deck: `./build.sh && ./publish.sh`, then copy `build/index-published.html` to the booth laptop. Fonts, images and reveal.js are all inside it.
+2. Open it in Chrome and press `F` for fullscreen. It works on 1080p and 4K screens at normal browser zoom.
+3. Leave it. Pressing a key or clicking pauses the loop; it restarts on its own after 45 seconds. `A` pauses or resumes it straight away.
+
+Timings are set per slide with `data-autoslide` (milliseconds) in `content/<id>.html`; the defaults are in `shared/footer.html`. The hand-edited booth slides are locked (`locked: true`), so `/uw-slides:generate-slides` leaves them alone. `/uw-slides:update-deck` will offer to replace `shared/header.html` and `shared/footer.html`; decline, or the embedded fonts and the auto-advance are lost.
+
 ## Working on this deck
 
 You need the uw-slides plugin installed in your agent; see [Install](https://github.com/aaarendt/uw-slide-deck-plugin#install). Then open this folder in Claude Code and run the `/uw-slides:` commands below, or ask in plain words ("rebuild the deck", "check accessibility"). The scripts also run without an agent; see [Scripts](#scripts).

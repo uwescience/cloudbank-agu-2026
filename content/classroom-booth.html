@@ -1,0 +1,220 @@
+<section data-slide="classroom-booth"
+         data-layout="custom" data-autoslide="11000"
+         aria-label="Slide 7: Teaching with data? Your students just open a browser"
+         class="slide">
+
+  <div class="layout">
+    <p class="eyebrow">CloudBank Classroom · for instructors</p>
+    <h1>Teaching with data? Your students <span class="hl">just open a browser.</span></h1>
+
+    <ol class="steps">
+      <li>
+        <p class="head">You share a link</p>
+        <p class="text">Your notebooks, from GitHub or your course site</p>
+      </li>
+      <li>
+        <p class="head">Students work in the browser</p>
+        <p class="text">Python or R, in JupyterLab or RStudio. Nothing to install</p>
+      </li>
+      <li>
+        <p class="head">CloudBank runs the hub</p>
+        <p class="text">University login, computing, storage, setup and support</p>
+      </li>
+    </ol>
+
+    <p class="start">Educators start with an <strong>Explore ACCESS allocation</strong></p>
+
+    <p class="source">Sources: ACCESS: CloudBank Classroom (support.access-ci.org) · Photo: eScience Institute, University of Washington, CC BY 4.0</p>
+  </div>
+
+  <div class="photo">
+    <img src="../assets/images/catalog-cb-classroom-reach/classroom.jpg" alt="People working on laptops at tables in a large classroom, with wall monitors showing notebooks">
+  </div>
+
+  <aside class="notes">
+    CLOUDBANK CLASSROOM. A cloud-hosted JupyterHub for teaching. Each student
+    gets a browser workspace with persistent storage, so nothing is installed
+    on their own computers. Instructors can keep materials in GitHub and share
+    them with nbgitpuller links, for example from the course's learning
+    management system. Students log in with their university credentials and
+    work in JupyterLab, RStudio or VS Code, in Python or R. Otter Grader helps
+    collect and grade work. CloudBank sets up and supports the course
+    environment, so instructors do not manage servers; ask help@cloudbank.org
+    which configurations are available. U.S.-based educators start with an
+    Explore ACCESS allocation. Classroom is built on the Berkeley Data Stack
+    (UC Berkeley's Data 8), and a partnership with 2i2c has brought it to
+    community colleges. Numbers (on the previous slide): 78 courses, nearly 40
+    schools, about 2,000 students.
+  </aside>
+
+  <style>
+    section[data-slide="classroom-booth"] {
+      --bg: var(--slide-bg-light);
+      --fg: var(--slide-text);
+      --fg-muted: var(--slide-text-muted);
+      --head: var(--slide-heading);
+      display: flex !important;
+      flex-direction: row !important;
+      background: var(--bg);
+      color: var(--fg);
+      position: relative;
+      text-align: left;
+    }
+
+    section[data-slide="classroom-booth"]::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: var(--slide-accent-size);
+      background: var(--slide-accent);
+      z-index: 1;
+    }
+
+    section[data-slide="classroom-booth"] .layout {
+      flex: 0 0 52%;
+      width: 52%;
+      height: 100%;
+      box-sizing: border-box;
+      min-width: 0;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      padding: clamp(2.5rem, 4.5vw, 4.5rem) clamp(1.5rem, 3.5vw, 4.5rem) clamp(1rem, 2vw, 2rem) clamp(2rem, 6vw, 7.5rem);
+    }
+
+    section[data-slide="classroom-booth"] p {
+      margin: 0;
+    }
+
+    section[data-slide="classroom-booth"] .eyebrow {
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.5vw, 1.75rem);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--fg-muted);
+      margin-bottom: var(--space-2);
+    }
+
+    section[data-slide="classroom-booth"] h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 3.3vw, 4rem);
+      font-weight: var(--slide-heading-weight);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+      color: var(--head);
+      margin: 0;
+    }
+
+    section[data-slide="classroom-booth"] .hl {
+      color: var(--slide-accent);
+    }
+
+    section[data-slide="classroom-booth"] .steps {
+      list-style: none;
+      counter-reset: step;
+      margin: auto 0;
+      padding: var(--space-4) 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    section[data-slide="classroom-booth"] .steps li {
+      counter-increment: step;
+      position: relative;
+      padding-left: 4.25rem;
+      min-height: 3rem;
+    }
+
+    section[data-slide="classroom-booth"] .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      background: var(--slide-accent);
+      color: var(--cb-white);
+      font-family: var(--font-display);
+      font-size: 1.625rem;
+      font-weight: 800;
+      line-height: 3rem;
+      text-align: center;
+    }
+
+    section[data-slide="classroom-booth"] .head {
+      font-family: var(--font-display);
+      font-size: clamp(1.625rem, 2.2vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--head);
+    }
+
+    section[data-slide="classroom-booth"] .text {
+      margin-top: 0.25rem;
+      font-size: clamp(1.5rem, 1.6vw, 1.875rem);
+      line-height: 1.3;
+      color: var(--fg);
+    }
+
+    section[data-slide="classroom-booth"] .start {
+      background: var(--slide-bg-subtle);
+      border-left: var(--slide-accent-size) solid var(--slide-accent);
+      padding: var(--space-2) var(--space-3);
+      font-size: clamp(1.5rem, 1.8vw, 2.125rem);
+      line-height: 1.3;
+    }
+
+    section[data-slide="classroom-booth"] .start strong {
+      color: var(--head);
+    }
+
+    section[data-slide="classroom-booth"] .source {
+      margin-top: var(--space-3);
+      font-size: clamp(1rem, 1.1vw, 1.25rem);
+      line-height: 1.3;
+      color: var(--fg-muted);
+    }
+
+    section[data-slide="classroom-booth"] .photo {
+      flex: 0 0 48%;
+      width: 48%;
+      height: 100%;
+      min-width: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    section[data-slide="classroom-booth"] .photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      margin: 0;
+      object-fit: cover;
+      object-position: 55% 50%;
+      border: 0;
+      box-shadow: none;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      section[data-slide="classroom-booth"].present .photo img {
+        animation: booth-zoom 11s ease-out both;
+      }
+      section[data-slide="classroom-booth"].present .steps li {
+        animation: booth-rise 0.6s ease-out both;
+      }
+      section[data-slide="classroom-booth"].present .steps li:nth-child(1) { animation-delay: 0.5s; }
+      section[data-slide="classroom-booth"].present .steps li:nth-child(2) { animation-delay: 1.2s; }
+      section[data-slide="classroom-booth"].present .steps li:nth-child(3) { animation-delay: 1.9s; }
+      section[data-slide="classroom-booth"].present .start {
+        animation: booth-rise 0.7s ease-out 2.8s both;
+      }
+    }
+  </style>
+</section>
