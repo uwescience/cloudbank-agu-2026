@@ -5,7 +5,7 @@ objective: obj-2
 locked: true
 ---
 # Key message
-From application to account in about a week; graduate students can lead projects
+From application to account in about a week
 
 ## Notes
 Ejected from catalog/cb-process. Hand-edited for the AGU booth loop (locked). Edit content/process.html directly.
