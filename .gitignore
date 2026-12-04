@@ -2,3 +2,5 @@ build/
 .DS_Store
 *.swp
 *~
+*.pyc
+tools/__pycache__/*

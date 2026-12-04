@@ -2,8 +2,8 @@
 id: title
 use: catalog/cb-title
 params:
-  title: "Generic Introduction to Cloudbank Talk"
-  presenter: "Anthony Arendt"
+  title: "Accelerating Discovery in the Commercial Cloud for Science & Engineering"
+  subtitle: "AGU FALL MEETING"
   affiliation: "University of Washington eScience Institute"
-  date: "Nov 2, 2026"
+  date: "Dec 7 - 11, 2026"
 ---

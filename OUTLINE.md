@@ -4,26 +4,27 @@
 # Outline: cloudbank-intro
 
 - Audience: Who this is for
-- Slides: 15
-- Planned minutes: 0 of 15 (15 slide(s) without a duration)
+- Slides: 16
+- Planned minutes: 0 of 15 (16 slide(s) without a duration)
 
 | # | ID | Key message | Layout | Min | Owner | Status | Objective |
 |---|----|-------------|--------|-----|-------|--------|-----------|
 | 1 | title | (catalog slide) | catalog/cb-title |  |  | draft |  |
-| 2 | why-cloud | (catalog slide) | catalog/cb-why-cloud |  |  | draft |  |
-| 3 | what-weve-heard | (catalog slide) | catalog/cb-what-weve-heard |  |  | draft |  |
-| 4 | what-is | (catalog slide) | catalog/cb-what-is |  |  | draft |  |
-| 5 | research-and-classroom | (catalog slide) | catalog/cb-research-and-classroom |  |  | draft |  |
-| 6 | eligibility | (catalog slide) | catalog/cb-eligibility |  |  | draft |  |
-| 7 | why-choose | (catalog slide) | catalog/cb-why-choose |  |  | draft |  |
-| 8 | award-tiers | (catalog slide) | catalog/cb-award-tiers |  |  | draft |  |
-| 9 | by-the-numbers | (catalog slide) | catalog/cb-by-the-numbers |  |  | draft |  |
-| 10 | rule-of-thumb-costs | (catalog slide) | catalog/cb-rule-of-thumb-costs |  |  | draft |  |
-| 11 | process | (catalog slide) | catalog/cb-process |  |  | draft |  |
-| 12 | nairr | (catalog slide) | catalog/cb-nairr |  |  | draft |  |
-| 13 | getting-help | (catalog slide) | catalog/cb-getting-help |  |  | draft |  |
-| 14 | feedback | Session feedback slide with a configurable survey URL | auto |  |  | draft (locked) |  |
-| 15 | thank-you | (catalog slide) | catalog/thank-you |  |  | draft |  |
+| 2 | agenda | (catalog slide) | catalog/agenda |  |  | draft |  |
+| 3 | why-cloud | (catalog slide) | catalog/cb-why-cloud |  |  | draft |  |
+| 4 | what-weve-heard | (catalog slide) | catalog/cb-what-weve-heard |  |  | draft |  |
+| 5 | what-is | (catalog slide) | catalog/cb-what-is |  |  | draft |  |
+| 6 | research-and-classroom | (catalog slide) | catalog/cb-research-and-classroom |  |  | draft |  |
+| 7 | classroom-reach | (catalog slide) | catalog/cb-classroom-reach |  |  | draft |  |
+| 8 | classroom-features | (catalog slide) | catalog/cb-classroom-features |  |  | draft |  |
+| 9 | eligibility | (catalog slide) | catalog/cb-eligibility |  |  | draft |  |
+| 10 | recommended-uses | (catalog slide) | catalog/cb-recommended-uses |  |  | draft |  |
+| 11 | why-choose | (catalog slide) | catalog/cb-why-choose |  |  | draft |  |
+| 12 | award-tiers | (catalog slide) | catalog/cb-award-tiers |  |  | draft |  |
+| 13 | by-the-numbers | (catalog slide) | catalog/cb-by-the-numbers |  |  | draft |  |
+| 14 | rule-of-thumb-costs | (catalog slide) | catalog/cb-rule-of-thumb-costs |  |  | draft |  |
+| 15 | process | (catalog slide) | catalog/cb-process |  |  | draft |  |
+| 16 | getting-help | (catalog slide) | catalog/cb-getting-help |  |  | draft |  |
 
 ## Objectives
 
