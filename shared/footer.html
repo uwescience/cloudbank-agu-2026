@@ -66,7 +66,8 @@
   })();
 
   // Count-up numbers: <span data-countup="2.24" data-decimals="2"
-  // data-prefix="$" data-suffix="M">$2.24M</span>. The final value is in the
+  // data-prefix="$" data-suffix="M">$2.24M</span>; data-delay="<ms>" waits
+  // before counting (for numbers that fade in later). The final value is in the
   // HTML, so screen readers, print and reduced-motion users see it as written.
   (function () {
     var DURATION = 1400;
@@ -81,9 +82,11 @@
         var target = parseFloat(el.getAttribute('data-countup'));
         if (isNaN(target)) return;
         var final = el.textContent, start = null;
+        var delay = parseInt(el.getAttribute('data-delay') || '0', 10);
         el.textContent = fmt(0, el);
         function step(ts) {
-          if (start === null) start = ts;
+          if (start === null) start = ts + delay;
+          if (ts < start) { requestAnimationFrame(step); return; }
           var t = Math.min(1, (ts - start) / DURATION);
           var eased = 1 - Math.pow(1 - t, 3);
           el.textContent = t < 1 ? fmt(target * eased, el) : final;

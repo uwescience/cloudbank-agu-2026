@@ -1,0 +1,174 @@
+<section data-slide="earth-community"
+         data-layout="custom" data-autoslide="13000"
+         aria-label="Slide 5: Your community is already here: 25 Earth science projects on CloudBank"
+         class="slide">
+
+  <div class="layout">
+    <p class="eyebrow">Earth science on CloudBank</p>
+    <h1>Your community is already here: <span class="hl"><span data-countup="25">25</span> Earth science projects</span></h1>
+
+    <ul class="themes">
+      <li>
+        <h2>Shared workspaces</h2>
+        <p>StratusGeo, a cloud workspace for geoscientists</p>
+      </li>
+      <li>
+        <h2>Climate and weather</h2>
+        <p>Testing AI forecasts of tropical cyclones</p>
+      </li>
+      <li>
+        <h2>Oceans</h2>
+        <p>Managing data from US research ships</p>
+      </li>
+      <li>
+        <h2>Earthquakes</h2>
+        <p>Modeling how stress moves between faults</p>
+      </li>
+      <li>
+        <h2>Water and snow</h2>
+        <p>Mapping mountain snowmelt from satellite radar</p>
+      </li>
+      <li>
+        <h2>Wildfire</h2>
+        <p>Data challenges on wildfire prediction</p>
+      </li>
+    </ul>
+
+    <p class="source">Source: ACCESS current-projects API, 2 December 2026; Earth science projects identified from public abstracts (CloudBank project-metadata-analysis)</p>
+  </div>
+
+  <aside class="notes">
+    YOUR COMMUNITY IS ALREADY HERE. As of 2 December 2026, 25 of the 281
+    active CloudBank Research awards are Earth science projects. The examples
+    on the slide, if asked: StratusGeo (formerly CryoCloud), a community
+    JupyterHub for geoscience; AI tropical-cyclone intensity errors
+    (Princeton); R2R, the Rolling Deck to Repository for the US research
+    fleet; fault-network stress transfer in the Permian Basin (USC); mountain
+    snowmelt from NISAR and Sentinel-1 radar (UW); Wildfire Commons data
+    challenges (SDSC). Others include Neotoma (fossil records), EarthChem and
+    SESAR (geochemistry samples), NCAR's data archive, OpenEarthscape and a
+    fast-growing group of AI agents for geoscience such as PaleoPAL and
+    earthaccess. Details per project: earth-science-awards.md in
+    uw-escience-cloudbank/project-metadata-analysis.
+  </aside>
+
+  <style>
+    section[data-slide="earth-community"] {
+      --bg: var(--slide-bg-dark);
+      --fg: var(--slide-text-on-dark);
+      --fg-muted: var(--slide-text-muted-on-dark);
+      --hl: var(--cb-accent-teal);
+      --theme: var(--cb-accent-amber);
+      background: var(--bg);
+      color: var(--fg);
+      position: relative;
+      text-align: left;
+    }
+
+    section[data-slide="earth-community"]::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: var(--slide-accent-size);
+      background: var(--slide-accent);
+    }
+
+    section[data-slide="earth-community"] .layout {
+      flex: 1;
+      height: 100%;
+      box-sizing: border-box;
+      min-width: 0;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      padding: clamp(2.5rem, 4.5vw, 4.5rem) clamp(2rem, 6vw, 7.5rem) clamp(3.5rem, 6vw, 6rem);
+    }
+
+    section[data-slide="earth-community"] .eyebrow {
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.5vw, 1.75rem);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--fg-muted);
+      margin: 0 0 var(--space-2);
+    }
+
+    section[data-slide="earth-community"] h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 3.6vw, 4.25rem);
+      font-weight: var(--slide-heading-weight);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+      color: var(--fg);
+      margin: 0;
+    }
+
+    section[data-slide="earth-community"] .hl {
+      color: var(--hl);
+      font-variant-numeric: tabular-nums;
+    }
+
+    section[data-slide="earth-community"] .themes {
+      flex: 1;
+      min-height: 0;
+      list-style: none;
+      margin: 0;
+      padding: var(--space-5) 0 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1rem, 1.8vw, 2rem) clamp(1.25rem, 2.5vw, 3rem);
+      align-content: center;
+    }
+
+    section[data-slide="earth-community"] .themes > li {
+      min-width: 0;
+      background: rgba(255, 255, 255, 0.06);
+      border-top: var(--slide-accent-size) solid var(--theme);
+      border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+      padding: var(--space-4) clamp(1.25rem, 2vw, 2.5rem);
+    }
+
+    section[data-slide="earth-community"] h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.625rem, 2.3vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--theme);
+      margin: 0 0 var(--space-2);
+    }
+
+    section[data-slide="earth-community"] .themes p {
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 2vw, 2.375rem);
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--fg);
+      margin: 0;
+    }
+
+    section[data-slide="earth-community"] .source {
+      position: absolute;
+      left: clamp(2rem, 6vw, 7.5rem);
+      right: clamp(2rem, 6vw, 7.5rem);
+      bottom: clamp(1rem, 2vw, 2rem);
+      font-size: clamp(1rem, 1.1vw, 1.25rem);
+      line-height: 1.3;
+      color: var(--fg-muted);
+      margin: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      section[data-slide="earth-community"].present .themes > li {
+        animation: booth-pop 0.6s ease-out both;
+      }
+      section[data-slide="earth-community"].present .themes > li:nth-child(1) { animation-delay: 0.6s; }
+      section[data-slide="earth-community"].present .themes > li:nth-child(2) { animation-delay: 0.9s; }
+      section[data-slide="earth-community"].present .themes > li:nth-child(3) { animation-delay: 1.2s; }
+      section[data-slide="earth-community"].present .themes > li:nth-child(4) { animation-delay: 1.5s; }
+      section[data-slide="earth-community"].present .themes > li:nth-child(5) { animation-delay: 1.8s; }
+      section[data-slide="earth-community"].present .themes > li:nth-child(6) { animation-delay: 2.1s; }
+    }
+  </style>
+</section>
