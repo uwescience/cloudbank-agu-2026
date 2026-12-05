@@ -1,16 +1,16 @@
 ---
 id: llmoxie-workshops
-title: "Run your workshop in the cloud, with AI built in"
+title: "LLMs for every participant, with nothing to set up"
 layout: custom
-layout_intent: "Dark slide: eyebrow and headline; a four-box flow (participants, JupyterHub, LLMoxie gateway in teal, AI models) joined by arrows; a proof block (295 participants in 6 workshops, two Earth science workshop cards); a full-width credit band for SSEC with the workshop contact; a source line"
+layout_intent: "Dark slide: eyebrow and headline; hub-and-spoke diagram (participants -> LLMoxie gateway in teal -> AWS, Azure, Google Cloud, with model families named); three benefits (ready on day one, a daily allowance, for research and learning); a usage line (295 participants); a full-width credit band for SSEC with the event contact; a source line"
 objective: obj-2
 locked: true
 ---
 # Key message
-Run your workshop in the cloud with AI built in: LLMoxie, built by the Scientific Software Engineering Center (SSEC) at the UW eScience Institute, served 295 participants in 6 workshops in summer 2026
+LLMoxie, built by SSEC at the UW eScience Institute, is one gateway to many LLMs across clouds: every participant gets a daily allowance and nothing to set up or bring
 
 ## Source
 UW eScience Institute SSEC, 2026 workshops (CloudBank pathways, 2026 workshops and architecture graphics supplied by the CloudBank team) · escience.washington.edu/llmoxie-informed-ai-workflows-for-researchers
 
 ## Notes
-Hand-edited for the AGU booth loop (locked). Edit content/llmoxie-workshops.html directly. Credit wording agreed with the CloudBank team: "LLMoxie is built by the Scientific Software Engineering Center (SSEC), UW eScience Institute". Do not add Schmidt Sciences. No third-party logos or model version names on the slide (they are in the speaker notes).
+Hand-edited for the AGU booth loop (locked). Edit content/llmoxie-workshops.html directly. Credit wording agreed with the CloudBank team: "LLMoxie is built by the Scientific Software Engineering Center (SSEC), UW eScience Institute". Do not add Schmidt Sciences. Keep the hub generic (not tied to NASA Earthdata) and the uses broad (notebooks, scripts, coding agents). No specific workshops on the slide (they are in the notes). No third-party logos or model version names.

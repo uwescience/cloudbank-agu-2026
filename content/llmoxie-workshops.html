@@ -1,72 +1,83 @@
 <section data-slide="llmoxie-workshops"
          data-layout="custom" data-autoslide="15000"
-         aria-label="Slide 9: Run your workshop in the cloud, with AI built in, with the LLMoxie gateway"
+         aria-label="Slide 9: LLMs for every participant, with nothing to set up, through the LLMoxie gateway"
          class="slide">
 
   <div class="layout">
-    <p class="eyebrow">AI-ready workshops · LLMoxie</p>
-    <h1>Run your workshop in the cloud, <span class="hl">with AI built in</span></h1>
+    <p class="eyebrow">LLMs for workshops and hackweeks · LLMoxie</p>
+    <h1>LLMs for every participant, <span class="hl">with nothing to set up</span></h1>
 
-    <ol class="flow" aria-label="How a workshop runs">
-      <li>
-        <p class="what">Participants</p>
-        <p class="how">Just a browser</p>
-      </li>
-      <li>
-        <p class="what">JupyterHub</p>
-        <p class="how">Next to the NASA Earthdata archive</p>
-      </li>
-      <li class="star">
-        <p class="what">LLMoxie gateway</p>
-        <p class="how">A budget for each participant</p>
-      </li>
-      <li>
-        <p class="what">AI models</p>
-        <p class="how">On AWS, Azure and Google Cloud</p>
-      </li>
-    </ol>
+    <div class="diagram" role="group" aria-label="How LLMoxie works">
+      <p class="sr-only">Diagram. Your participants, working in notebooks, code editors or the terminal, connect to LLMoxie, one gateway with one key. LLMoxie reaches models on AWS, Azure and Google Cloud, such as Claude, GPT, Llama, DeepSeek and Qwen.</p>
 
-    <div class="proof">
-      <p class="total"><strong><span data-countup="295" data-delay="2700">295</span> participants</strong> in 6 workshops, summer 2026, including:</p>
-      <ul class="workshops">
-        <li>
-          <p class="name">GO-BGC Float Data &amp; Science</p>
-          <p class="meta"><strong>70 participants</strong> · ocean biogeochemistry floats</p>
-        </li>
-        <li>
-          <p class="name">Responsible GenAI for NASA Earthdata</p>
-          <p class="meta"><strong>50 participants</strong> · on the StratusGeo hub</p>
-        </li>
-      </ul>
+      <div class="box who" aria-hidden="true">
+        <p class="what">Your participants</p>
+        <p class="how">In notebooks, code editors or the terminal</p>
+      </div>
+
+      <svg class="arrow" viewBox="0 0 60 20" aria-hidden="true" focusable="false"><path d="M2 10h46" stroke="currentColor" stroke-width="3" fill="none"/><path d="M44 3l12 7-12 7z" fill="currentColor"/></svg>
+
+      <div class="box gate" aria-hidden="true">
+        <p class="what">LLMoxie</p>
+        <p class="how">One gateway, one key</p>
+      </div>
+
+      <svg class="fan" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 150 C50 150 50 50 100 50 M0 150 L100 150 M0 150 C50 150 50 250 100 250" stroke="currentColor" stroke-width="3" fill="none" vector-effect="non-scaling-stroke"/>
+      </svg>
+
+      <div class="clouds" aria-hidden="true">
+        <p class="cloud">AWS</p>
+        <p class="cloud">Azure</p>
+        <p class="cloud">Google Cloud</p>
+        <p class="models">Claude, GPT, Llama, DeepSeek, Qwen and more</p>
+      </div>
     </div>
+
+    <ul class="points">
+      <li>
+        <p class="head">Ready on day one</p>
+        <p class="text">No installs, accounts or API keys to bring</p>
+      </li>
+      <li>
+        <p class="head">A daily allowance</p>
+        <p class="text">Each person gets a set amount per day, so no surprise bills</p>
+      </li>
+      <li>
+        <p class="head">For research and learning</p>
+        <p class="text">Notebooks, scripts, coding agents like Claude Code, and more</p>
+      </li>
+    </ul>
+
+    <p class="use"><strong><span data-countup="295" data-delay="2600">295</span> participants</strong> in 6 workshops in 2026. Built for hackweeks, workshops and summer schools across the Earth sciences.</p>
 
     <div class="credit">
       <p class="built">LLMoxie is built by the <strong>Scientific Software Engineering Center (SSEC), UW eScience Institute</strong></p>
-      <p class="partner">Running a workshop? Partner with us: <strong>scottyh@uw.edu</strong></p>
+      <p class="partner">Running an event? Partner with us: <strong>scottyh@uw.edu</strong></p>
     </div>
 
-    <p class="source">Source: UW eScience Institute SSEC, 2026 workshops · JupyterHubs with 2i2c · supported by the NAIRR Pilot and CloudBank</p>
+    <p class="source">Source: UW eScience Institute SSEC, 2026 workshops · supported by the NAIRR Pilot and CloudBank</p>
   </div>
 
   <aside class="notes">
-    AI-READY WORKSHOPS WITH LLMOXIE. Beyond CPUs, storage and GPUs, workshop
-    participants now need access to large language models. LLMoxie, built by
-    the Scientific Software Engineering Center (SSEC) at the UW eScience
-    Institute, is an AI gateway that gives every participant their own key
-    and budget, set by the organizers. It is built on LiteLLM and runs in an
-    Azure account through CloudBank; it routes to models on AWS Bedrock, Azure
-    AI Foundry and Google Vertex AI (for example Claude, GPT, Llama, DeepSeek
-    and Qwen). Participants need only a browser: the JupyterHub, run with
-    2i2c on AWS in us-west-2 through CloudBank, sits next to the NASA
-    Earthdata cloud archive, and AI agents in the hub call models through
-    LLMoxie. Summer 2026: 295 participants in 6 workshops across disciplines;
-    the two Earth science workshops were GO-BGC Float Data and Science (Global
-    Ocean Biogeochemistry Array, 70 participants, August 17 to 21) and
-    Responsible GenAI for NASA Earthdata (50 participants, August 24 to 28, on
-    the StratusGeo hub). The open-source control plane underneath is LLMaven
-    (NSF NAIRR award 240292). Built in the open with 2i2c and UW SSEC;
-    improvements go upstream to every hub. To partner on a workshop, email
-    Scott Henderson, scottyh@uw.edu.
+    LLMS FOR EVERY PARTICIPANT, WITH NOTHING TO SET UP. LLMoxie, built by the
+    Scientific Software Engineering Center (SSEC) at the UW eScience
+    Institute, is a gateway service: one key reaches many large language
+    models across several clouds (AWS Bedrock, Azure AI Foundry, Google
+    Vertex AI), for example Claude, GPT, Llama, DeepSeek and Qwen. Organizers
+    give each participant a set daily allowance, so costs stay predictable.
+    Participants spend no time configuring anything and do not need their
+    own LLM account, subscription or API key. They use the models however
+    they work: in Jupyter notebooks (for example Jupyter AI), in scripts, in
+    code editors such as VS Code, or with coding agents such as Claude Code,
+    for research and learning. It runs on cloud accounts paid through
+    CloudBank, under the NAIRR Pilot; the control plane is built on LiteLLM,
+    and the open-source software underneath is LLMaven (NSF NAIRR award
+    240292). In 2026 it served 295 participants in 6 workshops across
+    disciplines, including GO-BGC Float Data and Science (70 participants)
+    and Responsible GenAI for NASA Earthdata (50 participants, on the
+    StratusGeo hub, with 2i2c). To partner on an event, email Scott
+    Henderson, scottyh@uw.edu.
   </aside>
 
   <style>
@@ -99,7 +110,7 @@
       display: flex;
       flex-direction: column;
       gap: var(--space-3);
-      padding: clamp(2.5rem, 4vw, 4rem) clamp(2rem, 6vw, 7.5rem) clamp(3rem, 5vw, 5rem);
+      padding: clamp(2.25rem, 3.6vw, 3.75rem) clamp(2rem, 6vw, 7.5rem) clamp(3rem, 5vw, 5rem);
     }
 
     section[data-slide="llmoxie-workshops"] p {
@@ -130,50 +141,35 @@
       color: var(--hl);
     }
 
-    /* Flow: four boxes joined by arrows; the gateway is the star */
-    section[data-slide="llmoxie-workshops"] .flow {
-      list-style: none;
-      margin: auto 0 0;
-      padding: 0;
+    /* Hub and spoke: participants -> LLMoxie -> three clouds */
+    section[data-slide="llmoxie-workshops"] .diagram {
+      margin-top: auto;
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: clamp(2rem, 3.2vw, 3.75rem);
+      grid-template-columns: minmax(0, 1.05fr) 4rem minmax(0, 0.85fr) 5rem minmax(0, 1.3fr);
+      align-items: stretch;
+      padding-bottom: 3.25rem;  /* room for the model names under the clouds */
+      color: var(--fg-muted);
     }
 
-    section[data-slide="llmoxie-workshops"] .flow li {
-      position: relative;
-      min-width: 0;
+    section[data-slide="llmoxie-workshops"] .diagram > .box,
+    section[data-slide="llmoxie-workshops"] .diagram > .arrow {
+      align-self: center;
+    }
+
+    section[data-slide="llmoxie-workshops"] .box {
+      border-radius: var(--radius-lg);
+      padding: var(--space-3);
+    }
+
+    section[data-slide="llmoxie-workshops"] .box.who {
       background: rgba(255, 255, 255, 0.06);
       border: 2px solid var(--fg-muted);
-      border-radius: var(--radius-lg);
-      padding: var(--space-3) var(--space-3);
     }
 
-    section[data-slide="llmoxie-workshops"] .flow li + li::before {
-      content: "";
-      position: absolute;
-      top: 50%;
-      left: calc(-1 * clamp(2rem, 3.2vw, 3.75rem) + 0.375rem);
-      width: calc(clamp(2rem, 3.2vw, 3.75rem) - 1.25rem);
-      height: 0.25rem;
-      background: var(--fg-muted);
-      transform: translateY(-50%);
-    }
-
-    section[data-slide="llmoxie-workshops"] .flow li + li::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      left: -0.95rem;
-      border-left: 0.6rem solid var(--fg-muted);
-      border-top: 0.45rem solid transparent;
-      border-bottom: 0.45rem solid transparent;
-      transform: translateY(-50%);
-    }
-
-    section[data-slide="llmoxie-workshops"] .flow li.star {
+    section[data-slide="llmoxie-workshops"] .box.gate {
       background: var(--hl);
-      border-color: var(--hl);
+      text-align: center;
+      padding: var(--space-4) var(--space-3);
     }
 
     section[data-slide="llmoxie-workshops"] .what {
@@ -184,79 +180,121 @@
       color: var(--fg);
     }
 
+    section[data-slide="llmoxie-workshops"] .gate .what {
+      font-size: clamp(2rem, 3vw, 3.5rem);
+      font-weight: 900;
+      color: var(--cb-deep-navy);
+    }
+
     section[data-slide="llmoxie-workshops"] .how {
       margin-top: 0.375rem;
       font-family: var(--font-body);
-      font-size: clamp(1.5rem, 1.7vw, 2rem);
+      font-size: clamp(1.5rem, 1.6vw, 1.875rem);
       line-height: 1.25;
       color: var(--fg);
     }
 
-    section[data-slide="llmoxie-workshops"] .star .what,
-    section[data-slide="llmoxie-workshops"] .star .how {
+    section[data-slide="llmoxie-workshops"] .gate .how {
       color: var(--cb-deep-navy);
+      font-weight: 600;
     }
 
-    /* Proof: workshop numbers */
-    section[data-slide="llmoxie-workshops"] .proof {
-      margin-top: auto;
-      display: flex;
-      flex-direction: column;
-      gap: var(--space-2);
+    section[data-slide="llmoxie-workshops"] .arrow {
+      width: 100%;
+      height: auto;
+      padding: 0 0.5rem;
+      box-sizing: border-box;
     }
 
-    section[data-slide="llmoxie-workshops"] .total {
-      font-family: var(--font-body);
+    /* The fan spans the cloud boxes exactly: its three lines end at 1/6,
+       3/6 and 5/6 of the height, the centres of three equal rows */
+    section[data-slide="llmoxie-workshops"] .fan {
+      width: 100%;
+      height: 100%;
+    }
+
+    section[data-slide="llmoxie-workshops"] .clouds {
+      position: relative;
+      display: grid;
+      grid-template-rows: repeat(3, 1fr);
+      gap: var(--space-1);
+    }
+
+    section[data-slide="llmoxie-workshops"] .cloud {
+      font-family: var(--font-display);
       font-size: clamp(1.5rem, 1.9vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--fg);
+      background: rgba(255, 255, 255, 0.06);
+      border: 2px solid var(--fg-muted);
+      border-radius: var(--radius-md);
+      padding: 0.375rem var(--space-3);
+      display: flex;
+      align-items: center;
+    }
+
+    section[data-slide="llmoxie-workshops"] .models {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(100% + 0.5rem);
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.35vw, 1.75rem);
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--hl);
+    }
+
+    /* Three benefits */
+    section[data-slide="llmoxie-workshops"] .points {
+      list-style: none;
+      margin: var(--space-2) 0 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(1.25rem, 2.5vw, 3rem);
+    }
+
+    section[data-slide="llmoxie-workshops"] .points li {
+      min-width: 0;
+      border-top: var(--slide-accent-size) solid var(--amber);
+      padding-top: var(--space-2);
+    }
+
+    section[data-slide="llmoxie-workshops"] .head {
+      font-family: var(--font-display);
+      font-size: clamp(1.625rem, 2.1vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--amber);
+    }
+
+    section[data-slide="llmoxie-workshops"] .text {
+      margin-top: 0.375rem;
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.6vw, 1.875rem);
       line-height: 1.3;
       color: var(--fg);
     }
 
-    section[data-slide="llmoxie-workshops"] .total strong {
+    section[data-slide="llmoxie-workshops"] .use {
+      margin-top: auto;
+      font-family: var(--font-body);
+      font-size: clamp(1.5rem, 1.7vw, 2rem);
+      line-height: 1.3;
+      color: var(--fg);
+    }
+
+    section[data-slide="llmoxie-workshops"] .use strong {
       font-family: var(--font-display);
       font-weight: 900;
       color: var(--amber);
       font-variant-numeric: tabular-nums;
     }
 
-    section[data-slide="llmoxie-workshops"] .workshops {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: clamp(1.25rem, 2.5vw, 3rem);
-    }
-
-    section[data-slide="llmoxie-workshops"] .workshops li {
-      min-width: 0;
-      border-left: var(--slide-accent-size) solid var(--amber);
-      padding: 0.25rem 0 0.25rem var(--space-3);
-    }
-
-    section[data-slide="llmoxie-workshops"] .name {
-      font-family: var(--font-display);
-      font-size: clamp(1.5rem, 2vw, 2.375rem);
-      font-weight: 800;
-      line-height: 1.15;
-      color: var(--fg);
-    }
-
-    section[data-slide="llmoxie-workshops"] .meta {
-      margin-top: 0.25rem;
-      font-size: clamp(1.5rem, 1.5vw, 1.75rem);
-      line-height: 1.3;
-      color: var(--fg-muted);
-    }
-
-    section[data-slide="llmoxie-workshops"] .meta strong {
-      color: var(--amber);
-      font-weight: 700;
-    }
-
-    /* Credit band: SSEC, then the workshop contact */
+    /* Credit band: SSEC, then the event contact */
     section[data-slide="llmoxie-workshops"] .credit {
-      margin-top: auto;
       display: flex;
       flex-direction: column;
       gap: var(--space-1);
@@ -300,21 +338,21 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
-      section[data-slide="llmoxie-workshops"].present .flow li {
-        animation: booth-rise 0.5s ease-out both;
+      section[data-slide="llmoxie-workshops"].present .box.who {
+        animation: booth-rise 0.5s ease-out 0.3s both;
       }
-      section[data-slide="llmoxie-workshops"].present .flow li:nth-child(1) { animation-delay: 0.3s; }
-      section[data-slide="llmoxie-workshops"].present .flow li:nth-child(2) { animation-delay: 0.8s; }
-      section[data-slide="llmoxie-workshops"].present .flow li:nth-child(3) {
-        animation: booth-pop 0.7s ease-out 1.3s both;
+      section[data-slide="llmoxie-workshops"].present .box.gate {
+        animation: booth-pop 0.7s ease-out 0.8s both;
       }
-      section[data-slide="llmoxie-workshops"].present .flow li:nth-child(4) { animation-delay: 2s; }
-      section[data-slide="llmoxie-workshops"].present .proof {
-        animation: booth-rise 0.7s ease-out 2.7s both;
+      section[data-slide="llmoxie-workshops"].present .clouds {
+        animation: booth-rise 0.6s ease-out 1.4s both;
       }
-      section[data-slide="llmoxie-workshops"].present .credit {
-        animation: booth-rise 0.7s ease-out 3.4s both;
+      section[data-slide="llmoxie-workshops"].present .points li {
+        animation: booth-rise 0.6s ease-out both;
       }
+      section[data-slide="llmoxie-workshops"].present .points li:nth-child(1) { animation-delay: 2s; }
+      section[data-slide="llmoxie-workshops"].present .points li:nth-child(2) { animation-delay: 2.3s; }
+      section[data-slide="llmoxie-workshops"].present .points li:nth-child(3) { animation-delay: 2.6s; }
     }
   </style>
 </section>
